@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tablero de Tareas con Estrellas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>⭐ Tablero de Tareas ⭐</h1>
+    <p>Marca tus tareas del día y gana estrellas</p>
+  </header>
+
+  <section class="resumen">
+    <div class="tarjeta">
+      <p>Estrellas actuales</p>
+      <h2 id="estrellasActuales">0</h2>
+    </div>
+    <div class="tarjeta">
+      <p>Meta para el premio</p>
+      <h2 id="metaActual">10</h2>
+    </div>
+    <div class="tarjeta">
+      <p>Premios ganados</p>
+      <h2 id="premiosGanados">0</h2>
+    </div>
+  </section>
+
+  <section class="config">
+    <label for="inputMeta">Meta de estrellas para el premio:</label><br>
+    <input type="number" id="inputMeta" min="1" value="10">
+    <button id="btnGuardarMeta">Guardar meta</button>
+  </section>
+
+  <section class="agregar-tarea">
+    <input type="text" id="inputTarea" placeholder="Ej: Guardar los juguetes">
+    <button id="btnAgregarTarea">Agregar tarea</button>
+  </section>
+
+  <section class="lista-tareas">
+    <h2>Tareas de hoy</h2>
+    <ul id="listaTareas"></ul>
+  </section>
+
+  <section class="acciones">
+    <button id="btnNuevoDia">Comenzar nuevo día</button>
+  </section>
+
+  <div id="mensajeCelebracion" class="oculto">
+    <p> ¡Meta cumplida! ¡Es hora del premio! </p>
+    <button id="btnReclamarPremio">Reclamar premio</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

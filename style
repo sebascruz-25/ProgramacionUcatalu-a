@@ -1,0 +1,140 @@
+/* Estilos generales */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fef6e4;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  color: #f3722c;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #555;
+  margin-top: 0;
+}
+
+/* Tarjetas de resumen (estrellas, meta, premios) */
+.resumen {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-width: 120px;
+}
+
+.tarjeta p {
+  margin: 0;
+  color: #777;
+  font-size: 0.9em;
+}
+
+.tarjeta h2 {
+  color: #f9844a;
+  margin: 5px 0 0;
+  font-size: 2em;
+}
+
+/* Sección para configurar la meta */
+.config,
+.agregar-tarea {
+  margin: 20px auto;
+  max-width: 420px;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  width: 55%;
+  font-size: 1em;
+}
+
+button {
+  background-color: #90be6d;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #43aa8b;
+}
+
+/* Lista de tareas */
+.lista-tareas ul {
+  list-style: none;
+  padding: 0;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.tarea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  margin: 8px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.tarea span {
+  flex: 1;
+  text-align: left;
+}
+
+.tarea.hecha span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.btn-eliminar {
+  background-color: #f94144;
+  padding: 4px 10px;
+}
+
+/* Botón para reiniciar el día */
+.acciones {
+  margin: 25px 0;
+}
+
+#btnNuevoDia {
+  background-color: #577590;
+}
+
+#btnNuevoDia:hover {
+  background-color: #34495e;
+}
+
+/* Mensaje de celebración al cumplir la meta */
+#mensajeCelebracion {
+  background-color: #f9c74f;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: 20px auto;
+  font-size: 1.2em;
+}
+
+.oculto {
+  display: none;
+}
